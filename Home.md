@@ -1,4 +1,4 @@
-Welcome to the BugsInSpaceGame wiki!
+Шутер в стиле старых-добрых восьмибитных игр с 2D графикой, с уже знакомыми силуэтами персонажей, но в современной интерпретации.
 
 ![1](http://3.bp.blogspot.com/-kw0aUpUX_hc/ThS8d_ZX3gI/AAAAAAAAAU8/1e8AKM4mFEU/s320/Bugs1.png)
 
